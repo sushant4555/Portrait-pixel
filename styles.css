@@ -1,0 +1,63 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  width: 100%;
+  min-height: 100%;
+  overflow: auto;
+  background-color: #000000;
+  scrollbar-gutter: stable;
+  touch-action: auto;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  overflow: visible;
+  background-color: #000000;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: auto;
+}
+
+#wallpaper {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  background-color: #000000;
+}
+
+.zoom-controls {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.zoom-controls button {
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  background: rgba(18, 18, 22, 0.82);
+  color: #ffffff;
+  font: 24px/1 "SF Mono", "Menlo", "Consolas", monospace;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.zoom-controls button:hover {
+  background: rgba(52, 52, 60, 0.94);
+}
+
+.zoom-controls button:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+}
